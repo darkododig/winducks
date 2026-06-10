@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Winducks — Edmonton Creative Test Report | Homevu™</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --blue-primary: #1a6fc4;
+    --blue-dark: #155da0;
+    --blue-light: #e8f2fc;
+    --blue-mid: #2980d9;
+    --text-dark: #1a1a2e;
+    --text-body: #444;
+    --text-muted: #777;
+    --border: #e0eaf4;
+    --white: #ffffff;
+    --green: #27ae60;
+    --green-light: #eafaf1;
+    --red: #e74c3c;
+    --red-light: #fdf2f2;
+    --yellow: #f39c12;
+    --yellow-light: #fef9ee;
+    --bg-page: #f4f7fb;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Open Sans', sans-serif;
+    background: var(--bg-page);
+    color: var(--text-body);
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  /* ── NAV ── */
+  .topbar {
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    padding: 0 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 68px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  }
+
+  .logo {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+  }
+  .logo-main {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 22px;
+    color: var(--blue-primary);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+  .logo-main sup {
+    font-size: 10px;
+    font-weight: 600;
+    vertical-align: super;
+  }
+  .logo-sub {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 8.5px;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    margin-top: 2px;
+  }
+
+  .topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+  }
+  .topbar-right .report-label {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+  .btn-primary {
+    background: var(--blue-primary);
+    color: var(--white);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: background 0.2s;
+  }
+  .btn-primary:hover { background: var(--blue-dark); }
+
+  /* ── HERO BANNER ── */
+  .hero {
+    background: linear-gradient(135deg, var(--blue-primary) 0%, var(--blue-mid) 60%, #3a9de8 100%);
+    color: var(--white);
+    padding: 52px 40px 48px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+  .hero-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    position: relative;
+  }
+  .hero-eyebrow {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    opacity: 0.8;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .hero-eyebrow::before {
+    content: '';
+    display: inline-block;
+    width: 28px;
+    height: 2px;
+    background: rgba(255,255,255,0.6);
+  }
+  .hero h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: clamp(28px, 4vw, 42px);
+    line-height: 1.15;
+    margin-bottom: 12px;
+  }
+  .hero h1 span {
+    opacity: 0.85;
+    font-weight: 600;
+  }
+  .hero-meta {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+  }
+  .hero-meta-item {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .hero-meta-item .label {
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    opacity: 0.65;
+    font-weight: 600;
+  }
+  .hero-meta-item .value {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+  }
+  .meta-divider {
+    width: 1px;
+    height: 36px;
+    background: rgba(255,255,255,0.25);
+  }
+
+  /* ── LAYOUT ── */
+  .page-body {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+  }
+
+  /* ── SECTION ── */
+  .section {
+    margin-bottom: 40px;
+  }
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .section-icon {
+    width: 36px;
+    height: 36px;
+    background: var(--blue-primary);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .section-icon svg {
+    width: 18px;
+    height: 18px;
+    fill: white;
+  }
+  .section-title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 17px;
+    color: var(--text-dark);
+  }
+
+  /* ── VERDICT ── */
+  .verdict-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--blue-primary);
+    border-radius: 8px;
+    padding: 28px 32px;
+    box-shadow: 0 2px 12px rgba(26,111,196,0.07);
+  }
+  .verdict-card .verdict-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--blue-light);
+    color: var(--blue-primary);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 5px 12px;
+    border-radius: 20px;
+    margin-bottom: 14px;
+  }
+  .verdict-card h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color: var(--text-dark);
+    margin-bottom: 10px;
+  }
+  .verdict-card p {
+    color: var(--text-body);
+    line-height: 1.75;
+    font-size: 14px;
+  }
+  .verdict-card p strong {
+    color: var(--blue-primary);
+    font-weight: 600;
+  }
+  .verdict-highlights {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+  }
+  .vh-item {
+    flex: 1;
+    min-width: 160px;
+    background: var(--bg-page);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 14px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .vh-item .vh-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+  .vh-item .vh-value {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 22px;
+    color: var(--green);
+  }
+  .vh-item .vh-sub {
+    font-size: 11px;
+    color: var(--text-muted);
+  }
+
+  /* ── CREATIVE CARDS ── */
+  .cards-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .ad-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  }
+  .ad-card.winner {
+    border-color: var(--blue-primary);
+    box-shadow: 0 4px 20px rgba(26,111,196,0.15);
+  }
+
+  .ad-card-header {
+    background: var(--bg-page);
+    border-bottom: 1px solid var(--border);
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .ad-card.winner .ad-card-header {
+    background: var(--blue-primary);
+  }
+  .ad-card-label {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    color: var(--text-dark);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .ad-card.winner .ad-card-label {
+    color: var(--white);
+  }
+  .ad-card-label .emoji { font-size: 20px; }
+
+  .winner-pill {
+    background: var(--white);
+    color: var(--blue-primary);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 20px;
+  }
+
+  .ad-card-body {
+    padding: 20px;
+  }
+  .ad-card-subtitle {
+    font-size: 11px;
+    color: var(--text-muted);
+    margin-bottom: 16px;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .stat-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .stat-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 9px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 13px;
+  }
+  .stat-item:last-child { border-bottom: none; }
+  .stat-item .key {
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+  .stat-item .val {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    color: var(--text-dark);
+    font-size: 13px;
+  }
+  .stat-item .val.green { color: var(--green); }
+  .stat-item .val.blue { color: var(--blue-primary); }
+  .stat-item .val.red { color: var(--red); }
+
+  /* ── TABLE ── */
+  .table-wrap {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  thead tr {
+    background: var(--blue-primary);
+  }
+  thead th {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--white);
+    padding: 13px 18px;
+    text-align: left;
+  }
+  thead th:not(:first-child) { text-align: right; }
+
+  tbody tr:nth-child(even) { background: var(--bg-page); }
+  tbody tr:hover { background: var(--blue-light); }
+
+  tbody td {
+    padding: 12px 18px;
+    font-size: 13px;
+    color: var(--text-body);
+    border-bottom: 1px solid var(--border);
+    text-align: right;
+  }
+  tbody tr:last-child td { border-bottom: none; }
+  tbody td:first-child {
+    text-align: left;
+    font-weight: 500;
+    color: var(--text-dark);
+  }
+
+  tfoot td {
+    padding: 12px 18px;
+    font-size: 11px;
+    color: var(--text-muted);
+    border-top: 1px solid var(--border);
+    background: var(--bg-page);
+  }
+
+  .badge {
+    display: inline-block;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 9px;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 3px;
+    margin-left: 6px;
+    letter-spacing: 0.06em;
+  }
+  .badge.green { background: var(--green-light); color: var(--green); }
+  .badge.red { background: var(--red-light); color: var(--red); }
+  .badge.blue { background: var(--blue-light); color: var(--blue-primary); }
+
+  .winner-cell {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 12px;
+  }
+  .winner-cell.animated { color: var(--blue-primary); }
+  .winner-cell.man { color: var(--text-muted); }
+  .winner-cell.even { color: var(--text-muted); font-weight: 500; }
+
+  /* ── FUNNEL ── */
+  .funnel-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  .funnel-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  }
+  .funnel-card-header {
+    padding: 14px 20px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-bottom: 1px solid var(--border);
+  }
+  .funnel-card-header.animated {
+    background: var(--blue-primary);
+    color: var(--white);
+  }
+  .funnel-card-header.man {
+    background: var(--bg-page);
+    color: var(--text-dark);
+  }
+  .funnel-card-body {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .funnel-row {}
+  .funnel-row-meta {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5px;
+    font-size: 12px;
+  }
+  .funnel-row-meta .fl { color: var(--text-muted); font-weight: 500; }
+  .funnel-row-meta .fr { font-family: 'Montserrat', sans-serif; font-weight: 700; color: var(--text-dark); }
+  .bar-track {
+    height: 8px;
+    background: var(--border);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .bar-fill {
+    height: 100%;
+    border-radius: 4px;
+    transition: width 1s ease;
+  }
+  .bar-fill.blue { background: var(--blue-primary); }
+  .bar-fill.light { background: #a0c4e8; }
+
+  /* ── NOTE ── */
+  .note-card {
+    background: var(--yellow-light);
+    border: 1px solid #f5c97a;
+    border-left: 4px solid var(--yellow);
+    border-radius: 8px;
+    padding: 20px 24px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .note-icon {
+    font-size: 22px;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .note-content h4 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    color: var(--text-dark);
+    margin-bottom: 6px;
+  }
+  .note-content p {
+    font-size: 13px;
+    color: var(--text-body);
+    line-height: 1.7;
+  }
+  .note-content p + p { margin-top: 6px; }
+
+  /* ── ADSET TABLE SECTION ── */
+  .adset-label {
+    font-size: 11px;
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+
+  /* ── FOOTER ── */
+  .footer {
+    background: var(--white);
+    border-top: 1px solid var(--border);
+    padding: 28px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 20px;
+  }
+  .footer-brand {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 16px;
+    color: var(--blue-primary);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+  .footer-brand span {
+    font-size: 9px;
+    vertical-align: super;
+    font-weight: 600;
+  }
+  .footer-meta {
+    font-size: 12px;
+    color: var(--text-muted);
+    text-align: right;
+  }
+  .footer-tagline {
+    font-size: 11px;
+    color: var(--text-muted);
+    font-style: italic;
+  }
+
+  /* ── CERT BADGES ROW ── */
+  .cert-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .cert-badge {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 10px;
+    font-weight: 600;
+    color: var(--text-muted);
+    background: var(--bg-page);
+    border: 1px solid var(--border);
+    padding: 5px 10px;
+    border-radius: 4px;
+  }
+  .cert-badge .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--blue-primary);
+  }
+
+  @media (max-width: 700px) {
+    .cards-grid, .funnel-grid { grid-template-columns: 1fr; }
+    .hero { padding: 36px 20px; }
+    .hero-meta { gap: 16px; }
+    .meta-divider { display: none; }
+    .page-body { padding: 24px 16px 60px; }
+    .topbar { padding: 0 20px; }
+    .verdict-highlights { flex-direction: column; }
+    .footer { flex-direction: column; text-align: center; }
+    .footer-meta { text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="topbar">
+  <div class="logo">
+    <div class="logo-main">Homevu<sup>™</sup></div>
+    <div class="logo-sub">Digital Marketing</div>
+  </div>
+  <div class="topbar-right">
+    <span class="report-label">Client Report</span>
+    <a href="https://homevu.com" class="btn-primary">homevu.com</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">Meta Ads · Creative A/B Test Report</div>
+    <h1>Winducks Edmonton<br><span>Spring Window Cleaning Campaign</span></h1>
+    <div class="hero-meta">
+      <div class="hero-meta-item">
+        <span class="label">Period</span>
+        <span class="value">May 12 – May 31, 2026</span>
+      </div>
+      <div class="meta-divider"></div>
+      <div class="hero-meta-item">
+        <span class="label">Account</span>
+        <span class="value">#153541135593133</span>
+      </div>
+      <div class="meta-divider"></div>
+      <div class="hero-meta-item">
+        <span class="label">Budget</span>
+        <span class="value">$25 / day per ad set</span>
+      </div>
+      <div class="meta-divider"></div>
+      <div class="hero-meta-item">
+        <span class="label">Platform</span>
+        <span class="value">Meta (Facebook/Instagram)</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="page-body">
+
+  <!-- VERDICT -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      </div>
+      <h2 class="section-title">Campaign Verdict</h2>
+    </div>
+    <div class="verdict-card">
+      <div class="verdict-badge">
+        <span>📊</span> Summary Finding
+      </div>
+      <h3>Too close to call — more data needed before declaring a winner</h3>
+      <p>
+        Both ads performed similarly on nearly identical spend ($563 vs $567), and neither has produced enough conversions to draw a statistically confident conclusion. The <strong>Ad with Real People achieved a higher CTR (1.33% vs 1.23%)</strong> — a key metric that measures how compelling an ad is at getting people to click. A higher CTR means the real-person creative did a better job stopping the scroll and driving traffic to the site.
+      </p>
+      <p style="margin-top:12px;">
+        The <strong>Animated Duck ad converted slightly better</strong> — 8 conversions at $70.42 each vs 6 at $94.49 — but with only a 2-conversion difference, this gap is not large enough to conclude that one ad outperforms the other. Both results fall well within normal statistical variance. We need <strong>30–50+ conversions per creative</strong> to draw a reliable conclusion. The next step is to continue running both ads at the current or increased budget to gather sufficient data.
+      </p>
+      <div class="verdict-highlights">
+        <div class="vh-item">
+          <span class="vh-label">CTR Leader</span>
+          <span class="vh-value">Ad with Real People</span>
+          <span class="vh-sub">1.33% vs 1.23% — drives more clicks</span>
+        </div>
+        <div class="vh-item">
+          <span class="vh-label">Conversion Leader</span>
+          <span class="vh-value">Ad with Animated Duck</span>
+          <span class="vh-sub">8 vs 6 — slight edge, not conclusive</span>
+        </div>
+        <div class="vh-item">
+          <span class="vh-label">Spend</span>
+          <span class="vh-value">~Even</span>
+          <span class="vh-sub">$563 vs $567 — fair comparison</span>
+        </div>
+        <div class="vh-item">
+          <span class="vh-label">Data Needed</span>
+          <span class="vh-value">30–50+</span>
+          <span class="vh-sub">Conversions per ad for confidence</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CREATIVE CARDS -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">
+        <svg viewBox="0 0 24 24"><path d="M21 3H3c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H3V5h18v14zM8 15c0-1.66 1.34-3 3-3 .35 0 .69.07 1 .18V6h5v2h-3v7.03c-.02 1.64-1.35 2.97-3 2.97-1.66 0-3-1.34-3-3z"/></svg>
+      </div>
+      <h2 class="section-title">Creative Performance Breakdown</h2>
+    </div>
+    <div class="cards-grid">
+
+      <div class="ad-card">
+        <div class="ad-card-header">
+          <div class="ad-card-label">Animated Duck Ad</div>
+          <span style="font-family:'Montserrat',sans-serif;font-size:9px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-muted);">Higher Conversions</span>
+        </div>
+        <div class="ad-card-body">
+          <div class="ad-card-subtitle">Edmonton · Spring Window Cleaning</div>
+          <div class="stat-list">
+            <div class="stat-item"><span class="key">Spend</span><span class="val">$563.32</span></div>
+            <div class="stat-item"><span class="key">Impressions</span><span class="val">27,164</span></div>
+            <div class="stat-item"><span class="key">Reach</span><span class="val">12,318</span></div>
+            <div class="stat-item"><span class="key">CPM</span><span class="val">$20.74</span></div>
+            <div class="stat-item"><span class="key">Clicks</span><span class="val">334</span></div>
+            <div class="stat-item"><span class="key">Link Clicks</span><span class="val">179</span></div>
+            <div class="stat-item"><span class="key">CTR</span><span class="val">1.23%</span></div>
+            <div class="stat-item"><span class="key">CPC</span><span class="val">$1.69</span></div>
+            <div class="stat-item"><span class="key">Conversions</span><span class="val blue">8</span></div>
+            <div class="stat-item"><span class="key">Cost per Result</span><span class="val green">$70.42</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ad-card">
+        <div class="ad-card-header">
+          <div class="ad-card-label">Ad with Real People</div>
+          <span style="font-family:'Montserrat',sans-serif;font-size:9px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-muted);">Higher CTR</span>
+        </div>
+        <div class="ad-card-body">
+          <div class="ad-card-subtitle">Edmonton · Spring Window Cleaning</div>
+          <div class="stat-list">
+            <div class="stat-item"><span class="key">Spend</span><span class="val">$566.91</span></div>
+            <div class="stat-item"><span class="key">Impressions</span><span class="val">30,329</span></div>
+            <div class="stat-item"><span class="key">Reach</span><span class="val">12,886</span></div>
+            <div class="stat-item"><span class="key">CPM</span><span class="val">$18.69</span></div>
+            <div class="stat-item"><span class="key">Clicks</span><span class="val">403</span></div>
+            <div class="stat-item"><span class="key">Link Clicks</span><span class="val">211</span></div>
+            <div class="stat-item"><span class="key">CTR</span><span class="val">1.33%</span></div>
+            <div class="stat-item"><span class="key">CPC</span><span class="val">$1.41</span></div>
+            <div class="stat-item"><span class="key">Conversions</span><span class="val">6</span></div>
+            <div class="stat-item"><span class="key">Cost per Result</span><span class="val red">$94.49</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- HEAD TO HEAD TABLE -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">
+        <svg viewBox="0 0 24 24"><path d="M3 3h18v2H3zm0 4h18v2H3zm0 4h18v2H3zm0 4h18v2H3zm0 4h18v2H3z"/></svg>
+      </div>
+      <h2 class="section-title">Head-to-Head Metric Comparison</h2>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Metric</th>
+            <th>Animated Duck Ad</th>
+            <th>Ad with Real People</th>
+            <th>Difference</th>
+            <th>Winner</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Spend</td>
+            <td>$563.32</td>
+            <td>$566.91</td>
+            <td>$3.59</td>
+            <td><span class="winner-cell even">Even</span></td>
+          </tr>
+          <tr>
+            <td>Impressions</td>
+            <td>27,164</td>
+            <td>30,329</td>
+            <td>+3,165 Real People</td>
+            <td><span class="winner-cell man">Ad with Real People</span></td>
+          </tr>
+          <tr>
+            <td>Reach</td>
+            <td>12,318</td>
+            <td>12,886</td>
+            <td>+568 Real People</td>
+            <td><span class="winner-cell man">Ad with Real People</span></td>
+          </tr>
+          <tr>
+            <td>CPM</td>
+            <td>$20.74</td>
+            <td>$18.69</td>
+            <td>–$2.05 Real People</td>
+            <td><span class="winner-cell man">Ad with Real People</span></td>
+          </tr>
+          <tr>
+            <td>Clicks</td>
+            <td>334</td>
+            <td>403</td>
+            <td>+69 Real People<span class="badge blue">+20.7%</span></td>
+            <td><span class="winner-cell man">Ad with Real People</span></td>
+          </tr>
+          <tr>
+            <td>Link Clicks</td>
+            <td>179</td>
+            <td>211</td>
+            <td>+32 Real People<span class="badge blue">+17.9%</span></td>
+            <td><span class="winner-cell man">Ad with Real People</span></td>
+          </tr>
+          <tr>
+            <td>CTR</td>
+            <td>1.23%</td>
+            <td>1.33%</td>
+            <td>+0.10pp Real People</td>
+            <td><span class="winner-cell man">Ad with Real People</span></td>
+          </tr>
+          <tr>
+            <td>CPC</td>
+            <td>$1.69</td>
+            <td>$1.41</td>
+            <td>–$0.28 Real People<span class="badge blue">–16.6%</span></td>
+            <td><span class="winner-cell man">Ad with Real People</span></td>
+          </tr>
+          <tr>
+            <td><strong>Conversions</strong></td>
+            <td><strong>8</strong><span class="badge green">+33%</span></td>
+            <td>6</td>
+            <td>+2 Animated</td>
+            <td><span class="winner-cell animated">Animated Duck Ad</span></td>
+          </tr>
+          <tr>
+            <td><strong>Cost per Result</strong></td>
+            <td><strong>$70.42</strong><span class="badge green">–25.5%</span></td>
+            <td>$94.49</td>
+            <td>–$24.07 Animated</td>
+            <td><span class="winner-cell animated">Animated Duck Ad</span></td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="5">* Conversion event: Custom offsite conversion (ID: 763040933331739). Attribution: default window. Date range: May 12 – May 31, 2026.</td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+  </div>
+
+  <!-- VIDEO FUNNEL -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">
+        <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+      <h2 class="section-title">Video Retention Funnel</h2>
+    </div>
+    <div class="funnel-grid">
+
+      <div class="funnel-card">
+        <div class="funnel-card-header animated">
+          Animated Duck Ad — Video Drop-off
+        </div>
+        <div class="funnel-card-body">
+          <div class="funnel-row">
+            <div class="funnel-row-meta"><span class="fl">3-Second Plays</span><span class="fr">4,716 (100%)</span></div>
+            <div class="bar-track"><div class="bar-fill blue" style="width:100%"></div></div>
+          </div>
+          <div class="funnel-row">
+            <div class="funnel-row-meta"><span class="fl">25% Watched</span><span class="fr">3,762 (79.8%)</span></div>
+            <div class="bar-track"><div class="bar-fill blue" style="width:79.8%"></div></div>
+          </div>
+          <div class="funnel-row">
+            <div class="funnel-row-meta"><span class="fl">50% Watched</span><span class="fr">1,593 (33.8%)</span></div>
+            <div class="bar-track"><div class="bar-fill blue" style="width:33.8%"></div></div>
+          </div>
+          <div class="funnel-row">
+            <div class="funnel-row-meta"><span class="fl">75% Watched</span><span class="fr">933 (19.8%)</span></div>
+            <div class="bar-track"><div class="bar-fill blue" style="width:19.8%"></div></div>
+          </div>
+          <div class="funnel-row">
+            <div class="funnel-row-meta"><span class="fl">100% Watched</span><span class="fr">610 (12.9%)</span></div>
+            <div class="bar-track"><div class="bar-fill blue" style="width:12.9%"></div></div>
+          </div>
+          <div class="funnel-row">
+            <div class="funnel-row-meta"><span class="fl">Thruplays</span><span class="fr">616 (13.1%)</span></div>
+            <div class="bar-track"><div class="bar-fill blue" style="width:13.1%"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="funnel-card">
+        <div class="funnel-card-header man">
+          Ad with Real People — Video Drop-off
+        </div>
+        <div class="funnel-card-body">
+          <div class="funnel-row">
+            <div class="funnel-row-meta"><span class="fl">3-Second Plays</span><span class="fr">5,083 (100%)</span></div>
+            <div class="bar-track"><div class="bar-fill light" style="width:100%"></div></div>
+          </div>
+          <div class="funnel-row">
+            <div class="funnel-row-meta"><span class="fl">25% Watched</span><span class="fr">4,046 (79.6%)</span></div>
+            <div class="bar-track"><div class="bar-fill light" style="width:79.6%"></div></div>
+          </div>
+          <div class="funnel-row">
+            <div class="funnel-row-meta"><span class="fl">50% Watched</span><span class="fr">1,812 (35.6%)</span></div>
+            <div class="bar-track"><div class="bar-fill light" style="width:35.6%"></div></div>
+          </div>
+          <div class="funnel-row">
+            <div class="funnel-row-meta"><span class="fl">75% Watched</span><span class="fr">1,151 (22.6%)</span></div>
+            <div class="bar-track"><div class="bar-fill light" style="width:22.6%"></div></div>
+          </div>
+          <div class="funnel-row">
+            <div class="funnel-row-meta"><span class="fl">100% Watched</span><span class="fr">774 (15.2%)</span></div>
+            <div class="bar-track"><div class="bar-fill light" style="width:15.2%"></div></div>
+          </div>
+          <div class="funnel-row">
+            <div class="funnel-row-meta"><span class="fl">Thruplays</span><span class="fr">774 (15.2%)</span></div>
+            <div class="bar-track"><div class="bar-fill light" style="width:15.2%"></div></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- AD SETS -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">
+        <svg viewBox="0 0 24 24"><path d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-1 9H9V9h10v2zm-4 4H9v-2h6v2zm4-8H9V5h10v2z"/></svg>
+      </div>
+      <h2 class="section-title">Ad Set Summary</h2>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Ad Set</th>
+            <th>Daily Budget</th>
+            <th>Spend</th>
+            <th>Impressions</th>
+            <th>CTR</th>
+            <th>Conversions</th>
+            <th>Cost/Result</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              Edmonton Window Cleaning – Entry ID Page Views
+              <div class="adset-label">ID: 120240062586160711</div>
+            </td>
+            <td>$25.00</td>
+            <td>$572.36</td>
+            <td>30,414</td>
+            <td>1.33%</td>
+            <td>7</td>
+            <td>$81.77</td>
+          </tr>
+          <tr>
+            <td>
+              Test – Edmonton Window Cleaning – Entry ID Page Views
+              <div class="adset-label">ID: 120242419062530711</div>
+            </td>
+            <td>$25.00</td>
+            <td>$568.80</td>
+            <td>27,498</td>
+            <td>1.24%</td>
+            <td>8</td>
+            <td>$71.10</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- NOTE -->
+  <div class="section">
+    <div class="note-card">
+      <div class="note-icon">⚠️</div>
+      <div class="note-content">
+        <h4>Statistical Significance Note</h4>
+        <p>8 vs 6 conversions is a directionally meaningful result but not yet statistically conclusive. For high-confidence decision-making, we recommend reaching 30–50+ conversions per variant before fully committing to one creative direction.</p>
+        <p>The Animated Duck's 25% lower cost per result is a strong directional signal. Our recommendation is to continue running both creatives at the current or higher budget to accelerate data collection and confirm this trend before pausing either ad permanently.</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div>
+    <div class="footer-brand">Homevu<span>™</span></div>
+    <div class="footer-tagline">Helping Home Services Companies Thrive Since 2008</div>
+    <div style="margin-top:10px;">
+      <div class="cert-row">
+        <div class="cert-badge"><div class="dot"></div> Google Partner</div>
+        <div class="cert-badge"><div class="dot"></div> Google Analytics Certified</div>
+        <div class="cert-badge"><div class="dot"></div> Google Ads Certified</div>
+        <div class="cert-badge"><div class="dot"></div> Meta Ads</div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-meta">
+    <div>Prepared for: <strong>Winducks</strong></div>
+    <div>Account: #153541135593133</div>
+    <div style="margin-top:4px;">Generated: June 3, 2026</div>
+    <div style="margin-top:8px;"><a href="https://homevu.com" style="color:var(--blue-primary);font-weight:600;text-decoration:none;">homevu.com</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
